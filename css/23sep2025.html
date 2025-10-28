@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+    <script>
+
+    </script>
+</head>
+<body>
+    
+
+
+    <script>
+    // Function Defination
+    // proper naming Convention
+    //i.e Function names always  in camleCase
+
+    function myFunctionA(x,y){ //x and y are formal arguments/parameter
+        //function body
+        return x+y //40
+    }
+
+    //2 function celling
+    let result = myFunctionA(10,30);
+    console.log(result);
+
+
+    // function argument
+    let r2 = myFunctionA(10,myFunctionA(10,30))
+
+    console.log(r2)
+
+
+
+
+
+    // function defination
+    function a(){
+        return 10;
+    }
+    function b(){
+        return 20;
+    }
+    function c(a,b){
+        return a+b;
+    }
+    // function celling
+    let z = c( a(),b());
+
+    console.log(z);
+
+
+    //function defination
+    function e(){
+        return 20;
+
+    }
+    function f(){
+        return 30;
+    }
+    
+    function g(e,f){
+        return e+f;
+    }
+     
+    let x = g(e(), f());
+    console.log(x);
+
+
+    //function defination
+    function h(){
+        return 30;
+    }
+    function i(){
+        return 40;
+    }
+    function j(h,f){
+        return h+f;
+    }
+    
+    let x2 =j(h(),i());
+    console.log(x2)
+    
+
+
+    </script>
+</body>
+</html>
